@@ -1,0 +1,45 @@
+﻿@model List<GetPeopleVM>
+@{
+    int count = 0;
+}
+
+<div class="row">
+
+    <div class="col-lg-12 grid-margin stretch-card">
+        <div class="card">
+            <div class="card-body">
+                <h4 class="card-title">People Table</h4>
+                <a asp-action="create" class="btn btn-success">Create</a>
+                <div class="table-responsive">
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>Count</th>
+                                <th>Name.</th>
+                                <th>Image</th>
+                                <th>Settings</th>
+
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (GetPeopleVM getPeopleVM in Model)
+                            {
+                                <tr>
+                                    <td>@(++count)</td>
+                                    <td>@getPeopleVM.Name</td>
+                                    <td><img src="~/assets/images/@getPeopleVM.Image" alt="People Image" /></td>
+                                    <td>
+                                        <a class="btn btn-info" " asp-action="detail" asp-route-id="@getPeopleVM.Id">Detail</a>
+                                        <a class="btn btn-warning" asp-action="update" asp-route-id="@getPeopleVM.Id">Update</a>
+                                        <a class="btn btn-danger" asp-action="delete" asp-route-id="@getPeopleVM.Id">Delete</a>
+                                    </td>
+                                </tr>
+                            }
+
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

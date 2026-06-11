@@ -1,0 +1,309 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\cff\\Desktop\\Scenic\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|c:\\users\\cff\\desktop\\scenic\\scenic\\areas\\adminpanel\\controllers\\peoplecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|solutionrelative:scenic\\areas\\adminpanel\\controllers\\peoplecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|c:\\users\\cff\\desktop\\scenic\\scenic\\areas\\adminpanel\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|solutionrelative:scenic\\areas\\adminpanel\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|c:\\users\\cff\\desktop\\scenic\\scenic\\areas\\adminpanel\\viewmodels\\createpeoplevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|solutionrelative:scenic\\areas\\adminpanel\\viewmodels\\createpeoplevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|c:\\users\\cff\\desktop\\scenic\\scenic\\areas\\adminpanel\\views\\people\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|solutionrelative:scenic\\areas\\adminpanel\\views\\people\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|c:\\users\\cff\\desktop\\scenic\\scenic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|solutionrelative:scenic\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|c:\\users\\cff\\desktop\\scenic\\scenic\\controllers\\accountcontroller1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|solutionrelative:scenic\\controllers\\accountcontroller1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|c:\\users\\cff\\desktop\\scenic\\scenic\\areas\\adminpanel\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|solutionrelative:scenic\\areas\\adminpanel\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|c:\\users\\cff\\desktop\\scenic\\scenic\\areas\\adminpanel\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|solutionrelative:scenic\\areas\\adminpanel\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|c:\\users\\cff\\desktop\\scenic\\scenic\\areas\\adminpanel\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|solutionrelative:scenic\\areas\\adminpanel\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|c:\\users\\cff\\desktop\\scenic\\scenic\\areas\\adminpanel\\views\\people\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|solutionrelative:scenic\\areas\\adminpanel\\views\\people\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|c:\\users\\cff\\desktop\\scenic\\scenic\\areas\\adminpanel\\views\\people\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|solutionrelative:scenic\\areas\\adminpanel\\views\\people\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|c:\\users\\cff\\desktop\\scenic\\scenic\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|solutionrelative:scenic\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|c:\\users\\cff\\desktop\\scenic\\scenic\\scenic.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|solutionrelative:scenic\\scenic.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|c:\\users\\cff\\desktop\\scenic\\scenic\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|solutionrelative:scenic\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|c:\\users\\cff\\desktop\\scenic\\scenic\\areas\\adminpanel\\views\\people\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|solutionrelative:scenic\\areas\\adminpanel\\views\\people\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|c:\\users\\cff\\desktop\\scenic\\scenic\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|solutionrelative:scenic\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|c:\\users\\cff\\desktop\\scenic\\scenic\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ED633DDF-EF07-450B-8371-1EDC5E8F8F77}|Scenic\\Scenic.csproj|solutionrelative:scenic\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreatePeopleVM.cs",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Areas\\AdminPanel\\ViewModels\\CreatePeopleVM.cs",
+              "RelativeDocumentMoniker": "Scenic\\Areas\\AdminPanel\\ViewModels\\CreatePeopleVM.cs",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Areas\\AdminPanel\\ViewModels\\CreatePeopleVM.cs",
+              "RelativeToolTip": "Scenic\\Areas\\AdminPanel\\ViewModels\\CreatePeopleVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T09:48:07.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Program.cs",
+              "RelativeDocumentMoniker": "Scenic\\Program.cs",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Program.cs",
+              "RelativeToolTip": "Scenic\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T09:33:15.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Areas\\AdminPanel\\Views\\People\\Index.cshtml",
+              "RelativeDocumentMoniker": "Scenic\\Areas\\AdminPanel\\Views\\People\\Index.cshtml",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Areas\\AdminPanel\\Views\\People\\Index.cshtml",
+              "RelativeToolTip": "Scenic\\Areas\\AdminPanel\\Views\\People\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAiwCwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T09:17:35.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PeopleController.cs",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Areas\\AdminPanel\\Controllers\\PeopleController.cs",
+              "RelativeDocumentMoniker": "Scenic\\Areas\\AdminPanel\\Controllers\\PeopleController.cs",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Areas\\AdminPanel\\Controllers\\PeopleController.cs",
+              "RelativeToolTip": "Scenic\\Areas\\AdminPanel\\Controllers\\PeopleController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAMwFoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T09:15:02.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Scenic\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Scenic\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T09:06:54.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AccountController1.cs",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Controllers\\AccountController1.cs",
+              "RelativeDocumentMoniker": "Scenic\\Controllers\\AccountController1.cs",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Controllers\\AccountController1.cs",
+              "RelativeToolTip": "Scenic\\Controllers\\AccountController1.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwEEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T08:58:56.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Areas\\AdminPanel\\Views\\People\\Update.cshtml",
+              "RelativeDocumentMoniker": "Scenic\\Areas\\AdminPanel\\Views\\People\\Update.cshtml",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Areas\\AdminPanel\\Views\\People\\Update.cshtml",
+              "RelativeToolTip": "Scenic\\Areas\\AdminPanel\\Views\\People\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T08:38:23.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Areas\\AdminPanel\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Scenic\\Areas\\AdminPanel\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Areas\\AdminPanel\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Scenic\\Areas\\AdminPanel\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAAIoAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T08:36:17.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Areas\\AdminPanel\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Scenic\\Areas\\AdminPanel\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Areas\\AdminPanel\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Scenic\\Areas\\AdminPanel\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T08:22:59.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Areas\\AdminPanel\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Scenic\\Areas\\AdminPanel\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Areas\\AdminPanel\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Scenic\\Areas\\AdminPanel\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T08:12:16.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Areas\\AdminPanel\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Scenic\\Areas\\AdminPanel\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Areas\\AdminPanel\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Scenic\\Areas\\AdminPanel\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAAANQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T08:07:18.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Areas\\AdminPanel\\Views\\People\\Create.cshtml",
+              "RelativeDocumentMoniker": "Scenic\\Areas\\AdminPanel\\Views\\People\\Create.cshtml",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Areas\\AdminPanel\\Views\\People\\Create.cshtml",
+              "RelativeToolTip": "Scenic\\Areas\\AdminPanel\\Views\\People\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T08:37:59.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Scenic",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Scenic.csproj",
+              "RelativeDocumentMoniker": "Scenic\\Scenic.csproj",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Scenic.csproj",
+              "RelativeToolTip": "Scenic\\Scenic.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-11T09:06:48.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Scenic\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Scenic\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-11T09:06:28.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Areas\\AdminPanel\\Views\\People\\Detail.cshtml",
+              "RelativeDocumentMoniker": "Scenic\\Areas\\AdminPanel\\Views\\People\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Areas\\AdminPanel\\Views\\People\\Detail.cshtml",
+              "RelativeToolTip": "Scenic\\Areas\\AdminPanel\\Views\\People\\Detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T08:37:39.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Scenic\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Scenic\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T09:00:02.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Scenic\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\cff\\Desktop\\Scenic\\Scenic\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Scenic\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-11T08:59:11.025Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
